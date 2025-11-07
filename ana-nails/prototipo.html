@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Nails - Cadastro de Cliente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">💅 ANA<br>NAILS</div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Olá, o que está procurando hoje?">
+      <button>🔍</button>
+    </div>
+
+    <div class="menu">
+      <a href="central.html" class="menu-item">❓ CENTRAL DE ATENDIMENTO</a>
+      <div class="menu-item">👤 OLÁ, BEM VINDO(A)</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="cadastro-container">
+      <h1>Cadastro de Cliente</h1>
+
+      <form action="cadastrar.php" method="POST">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="Seu telefone" required>
+
+        <label for="endereco">Endereço</label>
+        <input type="text" id="endereco" name="endereco" placeholder="Seu endereço" required>
+
+        <button type="submit" class="btn-cadastrar">CADASTRAR</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

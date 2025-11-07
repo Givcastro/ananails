@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #ffe6f2;
+}
+
+/* ======= CABEÇALHO ======= */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ff4da6;
+  padding: 10px 30px;
+  color: white;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 300px;
+}
+
+.search-bar input {
+  border: none;
+  padding: 8px 15px;
+  outline: none;
+  flex: 1;
+  font-size: 13px;
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-item {
+  font-size: 12px;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  text-decoration: underline;
+  color: #ffe6f2;
+}
+
+.user {
+  background: #00a651;
+  color: white;
+  font-weight: bold;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+/* ======= FORMULÁRIO ======= */
+.cadastro-container {
+  background-color: #fff;
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 40px 60px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.cadastro-container h1 {
+  color: #ff1493;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+label {
+  font-weight: 500;
+  margin-top: 10px;
+  margin-left: 10px;
+  font-size: 18px;
+  color: #222;
+}
+
+input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 2px solid #555;
+  font-size: 16px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #ccc;
+}
+
+.btn-cadastrar {
+  margin-top: 25px;
+  align-self: center;
+  background-color: #ff66b2;
+  color: white;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-cadastrar:hover {
+  background-color: #ff4da6;
+}
